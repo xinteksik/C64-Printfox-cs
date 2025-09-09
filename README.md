@@ -1,8 +1,8 @@
 # C64 Printfox cs
+Tento repozitář obsahuje český překlad Printfox pro Commodore 64 včetně návodu a nástrojů pro fonty a tisk.
+
 This project is based on C64-Printfox by Claus Schlereth (MIT License).
 <br />https://github.com/LeshanDaFo/C64-Printfox
-
-# Printfox CS
 
 ## Stav překladu a obsah
 - rozložení klávesníce skoro jako na českém psacím stroji (čísla píšou v základu diakritiku, se SHIFT čísla a s CBM specíální znaky)
